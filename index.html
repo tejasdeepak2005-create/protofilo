@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tejas Bhosale | Computer Science Student & Aspiring Developer</title>
+    <meta name="description" content="Professional portfolio of Tejas Bhosale, a Computer Science Engineering student specializing in software development, data analytics, and machine learning." />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="./assets/index-D7SJIZsB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DPWjTXp8.css">
+  </head>
+  <body>
+    <!-- Cursor Tracker Radial Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <div class="nav-container">
+        <a href="#hero" class="logo">
+          <span class="logo-accent">&lt;</span>Tejas<span class="logo-accent">.B /&gt;</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Timeline</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-sm btn-glow">Get In Touch</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <!-- Scroll Progress Bar -->
+      <div class="scroll-progress" id="scrollProgress"></div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="mobile-nav-links">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Timeline</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="btn btn-glow mobile-btn">Get In Touch</a>
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge-available">
+            <span class="badge-pulse"></span>
+            Open to internships & collaborations
+          </div>
+          <h1 class="hero-title">
+            Solving real-world problems with <span class="gradient-text">code</span> & <span class="gradient-text">data analytics</span>.
+          </h1>
+          <p class="hero-subtitle">
+            I am a Computer Science Engineering student passionate about software development, data analytics, and machine learning. I enjoy building practical applications and uncovering insights from data.
+          </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <div class="hero-socials">
+            <span class="social-label">Profiles:</span>
+            <a href="https://github.com/tejmil" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/tejas-bhosale-13020m" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card-wrapper">
+            <div class="glass-card profile-card">
+              <div class="profile-avatar-container">
+                <img id="avatarImage" src="" alt="Tejas Bhosale" class="profile-avatar" />
+                <div class="avatar-glow"></div>
+              </div>
+              <div class="profile-info">
+                <h3>Tejas Bhosale</h3>
+                <p>Computer Science Student</p>
+                <div class="profile-divider"></div>
+                <div class="profile-meta-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Vadodara, Gujarat, India</span>
+                </div>
+                <div class="profile-meta-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                  <span>tejasdeepak2005@gmail.com</span>
+                </div>
+              </div>
+              <div class="card-glow-element"></div>
+            </div>
+            <!-- Decorative blur background elements -->
+            <div class="hero-bg-glow hero-bg-glow-1"></div>
+            <div class="hero-bg-glow hero-bg-glow-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">01 / About Me</span>
+          <h2 class="section-title">Designing tools for data, building for performance.</h2>
+          <div class="title-underline"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-bio">
+            <p class="lead-text">
+              I am a student currently pursuing my Bachelor of Technology (B.Tech) in Computer Science Engineering at Parul University (2023 – Present).
+            </p>
+            <p>
+              I focus on the intersection of backend software engineering, data analytics, and machine learning. I enjoy building practical applications using Node.js and Python, developing business intelligence dashboards using Power BI and SQL, and predicting data patterns with machine learning frameworks. I'm always looking to expand my knowledge in modern full-stack development, cloud computing, and cloud architectures.
+            </p>
+            
+            <!-- Statistics Grid -->
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-num gradient-text">B.Tech</div>
+                <div class="stat-label">Computer Science Eng.</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num gradient-text">3+</div>
+                <div class="stat-label">Featured Projects</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num gradient-text">2023</div>
+                <div class="stat-label">Start Year @ Parul Univ</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-skills">
+            <div class="skills-card glass-card">
+              <div class="skills-tabs">
+                <button class="tab-btn active" data-tab="languages">Languages</button>
+                <button class="tab-btn" data-tab="web-db">Web & Database</button>
+                <button class="tab-btn" data-tab="analytics-tools">Analytics & Tools</button>
+              </div>
+              
+              <div class="skills-tab-content">
+                <!-- Languages Tab -->
+                <div class="tab-pane active" id="languages">
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Python</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Java</span>
+                      <span>80%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>SQL</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>C / JavaScript</span>
+                      <span>75%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%"></div></div>
+                  </div>
+                </div>
+                
+                <!-- Web & Database Tab -->
+                <div class="tab-pane" id="web-db">
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>HTML5 & CSS3</span>
+                      <span>90%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Node.js & Express.js (REST APIs)</span>
+                      <span>80%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>MySQL & Relational DBMS</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>MongoDB & NoSQL</span>
+                      <span>75%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%"></div></div>
+                  </div>
+                </div>
+                
+                <!-- Analytics & Tools Tab -->
+                <div class="tab-pane" id="analytics-tools">
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Power BI & Tableau Dashboarding</span>
+                      <span>90%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Excel & Data Preprocessing</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Git, GitHub & VS Code Workflow</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span>Machine Learning Fundamentals (Scikit-learn)</span>
+                      <span>70%</span>
+                    </div>
+                    <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 70%"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="card-glow-element"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">02 / Project Portfolio</span>
+          <h2 class="section-title">Academic & Self-Driven Works</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="dev">Development</button>
+          <button class="filter-btn" data-filter="analytics-ml">Data & ML</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Hidden Cookies Detector (Dev) -->
+          <div class="project-card glass-card" data-category="dev" data-project="cookies">
+            <div class="project-image-wrapper">
+              <img id="projectCreativeImg" src="" alt="Hidden Cookies Detector Web Application Mockup" class="project-image" />
+              <div class="project-overlay">
+                <span class="project-action-text">View Case Study</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Web Security / Backend</span>
+              <h3>Hidden Cookies Detector</h3>
+              <p>A privacy-focused application that scans websites for tracking cookies, assesses their privacy threat levels, and generates comprehensive scan reports.</p>
+              <div class="project-tags">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>Puppeteer</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+            <div class="card-glow-element"></div>
+          </div>
+
+          <!-- Project 2: AI Sentiment Analyzer (Analytics & ML) -->
+          <div class="project-card glass-card" data-category="analytics-ml" data-project="sentiment">
+            <div class="project-image-wrapper">
+              <img id="projectSentimentImg" src="" alt="AI Based Sentiment Analyzer Interface" class="project-image" />
+              <div class="project-overlay">
+                <span class="project-action-text">View Case Study</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Machine Learning / NLP</span>
+              <h3>AI Sentiment Analyzer</h3>
+              <p>A natural language processing application that parses text submissions and uses classification algorithms to predict emotional sentiment metrics.</p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Pandas</span>
+                <span>Text Preprocessing</span>
+              </div>
+            </div>
+            <div class="card-glow-element"></div>
+          </div>
+
+          <!-- Project 3: Power BI OLA Rides Dashboard (Analytics & ML) -->
+          <div class="project-card glass-card" data-category="analytics-ml" data-project="ola">
+            <div class="project-image-wrapper">
+              <img id="projectDashboardImg" src="" alt="Power BI OLA rides Dashboard Mockup" class="project-image" />
+              <div class="project-overlay">
+                <span class="project-action-text">View Case Study</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Data Analytics / BI</span>
+              <h3>OLA Rides Dashboard</h3>
+              <p>Interactive business intelligence workspace analyzing booking data, rides cancellation trends, customer ratings, and monthly revenue performance.</p>
+              <div class="project-tags">
+                <span>Power BI</span>
+                <span>SQL</span>
+                <span>Microsoft Excel</span>
+                <span>Data Viz</span>
+              </div>
+            </div>
+            <div class="card-glow-element"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline/Experience Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">03 / Education & Journey</span>
+          <h2 class="section-title">Academic & Project Timeline</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Line -->
+          <div class="timeline-line"></div>
+
+          <!-- Timeline Item 1: B.Tech Student -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 - Present</div>
+            <div class="timeline-content glass-card">
+              <span class="role-tag">Degree</span>
+              <h3>B.Tech in Computer Science Engineering</h3>
+              <h4 class="company-name">Parul University | Vadodara, Gujarat</h4>
+              <p>Studying primary computer science topics including Data Structures & Algorithms, Object-Oriented Programming, and DBMS. Actively coding software and data analytics modules, building Power BI dashboards, and working with SQL/NoSQL databases.</p>
+              <div class="card-glow-element"></div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: Project Milestones -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 - 2025</div>
+            <div class="timeline-content glass-card">
+              <span class="role-tag">Project Milestone</span>
+              <h3>Full-Stack Security & Analytics Tools</h3>
+              <h4 class="company-name">Self-Driven Research & Coding</h4>
+              <p>Developed full-stack web architectures like the Hidden Cookies Detector utilizing Node.js, Express, and MongoDB. Practiced Puppeteer automated scraping to execute remote script assessments and cookies safety evaluations.</p>
+              <div class="card-glow-element"></div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: Data Analytics & ML -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024</div>
+            <div class="timeline-content glass-card">
+              <span class="role-tag">Skill Milestone</span>
+              <h3>Data Science & Business Intelligence</h3>
+              <h4 class="company-name">Analytics Dashboards & ML</h4>
+              <p>Structured transactional rides data in SQL, mapped relational models, and generated high-impact BI panels. Built predictive models in Python using Pandas and Scikit-learn for text sentiment processing pipelines.</p>
+              <div class="card-glow-element"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">04 / Contact Me</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <h3>Let's collaborate on code or data analytics!</h3>
+            <p class="contact-panel-desc">
+              I'm always open to discussing new opportunities, internship positions, creative development projects, or data consulting. Shoot me an email or find me on Github/LinkedIn!
+            </p>
+            
+            <div class="contact-details">
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
+                <div>
+                  <span class="detail-label">Email Me</span>
+                  <a href="mailto:tejasdeepak2005@gmail.com" class="detail-value">tejasdeepak2005@gmail.com</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Vadodara, Gujarat, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <div class="glass-card form-card">
+              <form id="contactForm" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+                <div class="form-group">
+                  <input type="text" id="name" name="name" class="form-control" required placeholder=" " />
+                  <label for="name" class="form-label">Full Name</label>
+                  <span class="form-error-msg">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                  <input type="email" id="email" name="email" class="form-control" required placeholder=" " />
+                  <label for="email" class="form-label">Email Address</label>
+                  <span class="form-error-msg">Please enter a valid email address</span>
+                </div>
+                <div class="form-group">
+                  <textarea id="message" name="message" class="form-control" rows="5" required placeholder=" "></textarea>
+                  <label for="message" class="form-label">Your Message</label>
+                  <span class="form-error-msg">Please type a message</span>
+                </div>
+                <button type="submit" class="btn btn-glow btn-submit" id="submitBtn">
+                  <span class="btn-text">Send Message</span>
+                  <span class="btn-spinner"></span>
+                </button>
+              </form>
+              <div class="card-glow-element"></div>
+              
+              <!-- Form Success Screen -->
+              <div class="form-success-overlay" id="formSuccessOverlay">
+                <div class="success-content">
+                  <div class="success-icon-wrapper">
+                    <svg class="success-icon" viewBox="0 0 52 52">
+                      <circle class="success-icon-circle" cx="26" cy="26" r="25" fill="none"/>
+                      <path class="success-icon-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                    </svg>
+                  </div>
+                  <h3>Message Sent!</h3>
+                  <p>Thank you for reaching out, Tejas will get back to you as soon as possible.</p>
+                  <button class="btn btn-secondary btn-sm" id="resetFormBtn">Send Another Message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <p class="copyright">&copy; 2026 Tejas Bhosale. All rights reserved.</p>
+        <p class="design-credit">Designed & Coded from scratch with Vanilla Web tech.</p>
+      </div>
+    </footer>
+
+    <!-- Project Details Case Study Modal -->
+    <div class="modal" id="projectModal" aria-hidden="true" role="dialog">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-wrapper">
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close Modal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <div class="modal-body">
+          <div class="modal-img-container">
+            <img id="modalImg" src="" alt="Project Preview" class="modal-img" />
+          </div>
+          <div class="modal-content-details">
+            <span class="modal-category" id="modalCategory">Category</span>
+            <h2 class="modal-title" id="modalTitle">Project Title</h2>
+            <div class="modal-tags" id="modalTags">
+              <!-- Dynamically populated -->
+            </div>
+            
+            <div class="modal-case-study">
+              <h3>The Challenge</h3>
+              <p id="modalChallenge">Loading details...</p>
+              
+              <h3>The Solution</h3>
+              <p id="modalSolution">Loading details...</p>
+              
+              <h3>Key Results & Features</h3>
+              <p id="modalResults">Loading details...</p>
+            </div>
+
+            <div class="modal-actions">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modalDemoLink">
+                Live Demo
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="modalCodeLink">
+                GitHub Repo
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- main bundle entry -->
+  </body>
+</html>
